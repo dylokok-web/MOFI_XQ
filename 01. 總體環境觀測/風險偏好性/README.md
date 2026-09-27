@@ -82,7 +82,7 @@
 
 ### 方式 A — 懶人包看盤頁面（最簡單）✅
 1. [下載看盤頁面 `.daox`](https://github.com/mophyfei/MOFI_XQ/raw/main/01.%20%E7%B8%BD%E9%AB%94%E7%92%B0%E5%A2%83%E8%A7%80%E6%B8%AC/%E9%A2%A8%E9%9A%AA%E5%81%8F%E5%A5%BD%E6%80%A7/01.%20%E7%92%B0%E5%A2%83%E9%9D%A2%20-%20%E8%B3%87%E9%87%91%E9%A2%A8%E9%9A%AA%E5%81%8F%E5%A5%BD%E7%9C%8B%E7%9B%A4%E9%A0%81%E9%9D%A2%20%28%E8%80%81%E5%A2%A8%E5%84%AA%E6%83%A0%E7%A2%BC%EF%BC%9A%40MOFI%29.daox)
-2. XQ → 匯入頁面 → 直接得到設定好的看盤頁（如上方封面）
+2. XQ →「**自訂頁面**」→「**匯入頁面**」→ 直接得到設定好的看盤頁（如上方封面）
 
 ### 方式 B — 自行套用指標
 1. [下載指標 `.xsb`](https://github.com/mophyfei/MOFI_XQ/raw/main/01.%20%E7%B8%BD%E9%AB%94%E7%92%B0%E5%A2%83%E8%A7%80%E6%B8%AC/%E9%A2%A8%E9%9A%AA%E5%81%8F%E5%A5%BD%E6%80%A7/01.%20%E7%92%B0%E5%A2%83%E9%9D%A2%20-%20%E9%A2%A8%E9%9A%AA%E5%81%8F%E5%A5%BD%E6%80%A7%20%28%E8%80%81%E5%A2%A8%E5%84%AA%E6%83%A0%E7%A2%BC%EF%BC%9A%40MOFI%29.xsb) 或用 [🚀 一鍵匯入工具](https://github.com/mophyfei/MOFI_XQ/releases/latest/download/XQ-Script-Importer.exe)
