@@ -49,7 +49,7 @@
 XQ App 完成簽署，就能免費看美股即時報價；電腦版的開通條件也寫在同一頁。<br>
 報價如果是延遲的，圖上的標記和警示也會跟著晚。
 
-[![開通免費美股即時報價](https://img.shields.io/badge/📈_開通免費美股即時報價-F59E0B?style=for-the-badge)](https://www.xq.com.tw/us-realtime/)
+[![開通免費美股即時報價](https://img.shields.io/badge/📈_開通免費美股即時報價-F59E0B?style=for-the-badge)](https://www.xq.com.tw/us-realtime/?utm_source=mofi&utm_medium=kol&utm_campaign=2026_usrt_retention&utm_content=261211_orb_script)
 
 </div>
 

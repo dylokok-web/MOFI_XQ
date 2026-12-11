@@ -4,7 +4,7 @@
 
 **XQ 全球贏家（嘉實資訊）自製 XScript 指標收藏**
 
-<sub>依觀測面分類 · 每支附圖文說明頁 · 一鍵匯入 · 綁定 `@MOFI` 解鎖</sub>
+<sub>依觀測面分類 · 每支附圖文說明頁 · 一鍵匯入 · 綁定 `@MOFI` 解鎖 · 🔓 明碼開源系列免綁碼</sub>
 
 <br>
 
@@ -14,6 +14,7 @@
 ![平台](https://img.shields.io/badge/平台-XQ_全球贏家-00A1E0?style=flat-square)
 ![市場](https://img.shields.io/badge/市場-台股_×_美股-9333EA?style=flat-square)
 ![優惠碼](https://img.shields.io/badge/解鎖-綁定_@MOFI-FF6B6B?style=flat-square)
+![明碼開源](https://img.shields.io/badge/🔓_明碼開源-1_支-3DDC84?style=flat-square)
 
 </div>
 
@@ -52,6 +53,28 @@
 [![看說明頁](https://img.shields.io/badge/📄_看完整說明頁-2563EB?style=for-the-badge)](00.%20%E7%9C%8B%E7%9B%A4%E9%A0%81%E9%9D%A2/ZERO%20SYSTEM%20PRO%20MAX/)
 &nbsp;
 [![下載版面](https://img.shields.io/badge/⬇️_直接下載_(.daox)-3DDC84?style=for-the-badge)](https://github.com/mophyfei/MOFI_XQ/raw/main/00.%20%E7%9C%8B%E7%9B%A4%E9%A0%81%E9%9D%A2/ZERO%20SYSTEM%20PRO%20MAX/ZERO%20SYSTEM%20PRO%20MAX%20%28%E8%80%81%E5%A2%A8%E5%84%AA%E6%83%A0%E7%A2%BC%EF%BC%9A%40MOFI%29.daox)
+
+</div>
+
+---
+
+<div align="center">
+
+## 🔓 明碼開源系列：兩個月送 10 支美股相關腳本
+
+**不鎖碼、免綁碼、原始碼公開**：可以直接用，也可以打開看怎麼寫、自己改。<br>
+<sub>2026-12 起陸續放上來 · 授權：自由使用、修改，轉貼請附原始連結</sub>
+
+<br>
+
+<a href="03.%20%E6%8A%80%E8%A1%93%E9%9D%A2%E8%A7%80%E6%B8%AC/%E9%96%8B%E7%9B%A4%E5%8D%80%E9%96%93%E7%AA%81%E7%A0%B4%20ORB%20PRO/"><img src="03.%20%E6%8A%80%E8%A1%93%E9%9D%A2%E8%A7%80%E6%B8%AC/%E9%96%8B%E7%9B%A4%E5%8D%80%E9%96%93%E7%AA%81%E7%A0%B4%20ORB%20PRO/assets/cover.png" width="720" alt="明碼開源第 1 彈：開盤區間突破 ORB PRO"></a><br>
+<b>第 1 彈：開盤區間突破 ORB PRO</b> · <sub>指標＋警示 · 台股／台指期／美股通用</sub>
+
+<br><br>
+
+[![看第 1 彈](https://img.shields.io/badge/📄_第_1_彈：開盤區間突破_ORB_PRO-3DDC84?style=for-the-badge)](03.%20%E6%8A%80%E8%A1%93%E9%9D%A2%E8%A7%80%E6%B8%AC/%E9%96%8B%E7%9B%A4%E5%8D%80%E9%96%93%E7%AA%81%E7%A0%B4%20ORB%20PRO/)
+&nbsp;
+[![開通免費美股即時報價](https://img.shields.io/badge/📈_開通免費美股即時報價-F59E0B?style=for-the-badge)](https://www.xq.com.tw/us-realtime/?utm_source=mofi&utm_medium=kol&utm_campaign=2026_usrt_retention&utm_content=261211_orb_script)
 
 </div>
 
@@ -193,6 +216,8 @@
 ## 📜 授權與聯絡
 
 本專案**保留所有權利（All Rights Reserved）**；腳本僅供綁定 `@MOFI` 之使用者個人學習使用，**未經授權禁止轉售、散布或商業使用**。
+
+**例外：標 🔓 的明碼開源系列**，可以自由使用、修改；轉貼或改作分享時，請附上該腳本說明頁的原始連結（授權寫在各腳本說明頁）。
 
 ---
 
