@@ -8,13 +8,13 @@
 
 <br>
 
-![腳本](https://img.shields.io/badge/腳本-13_支-3DDC84?style=flat-square)
+![腳本](https://img.shields.io/badge/腳本-14_支-3DDC84?style=flat-square)
 ![版面](https://img.shields.io/badge/看盤版面-1_套-2E9E83?style=flat-square)
 ![分類](https://img.shields.io/badge/分類-依觀測面-4C8BF5?style=flat-square)
 ![平台](https://img.shields.io/badge/平台-XQ_全球贏家-00A1E0?style=flat-square)
 ![市場](https://img.shields.io/badge/市場-台股_×_美股-9333EA?style=flat-square)
 ![優惠碼](https://img.shields.io/badge/解鎖-綁定_@MOFI-FF6B6B?style=flat-square)
-![明碼開源](https://img.shields.io/badge/🔓_明碼開源-1_支-3DDC84?style=flat-square)
+![明碼開源](https://img.shields.io/badge/🔓_明碼開源-2_支-3DDC84?style=flat-square)
 
 </div>
 
@@ -67,14 +67,16 @@
 
 <br>
 
-<a href="03.%20%E6%8A%80%E8%A1%93%E9%9D%A2%E8%A7%80%E6%B8%AC/%E9%96%8B%E7%9B%A4%E5%8D%80%E9%96%93%E7%AA%81%E7%A0%B4%20ORB%20PRO/"><img src="03.%20%E6%8A%80%E8%A1%93%E9%9D%A2%E8%A7%80%E6%B8%AC/%E9%96%8B%E7%9B%A4%E5%8D%80%E9%96%93%E7%AA%81%E7%A0%B4%20ORB%20PRO/assets/cover.png" width="720" alt="明碼開源第 1 彈：開盤區間突破 ORB PRO"></a><br>
-<b>第 1 彈：開盤區間突破 ORB PRO</b> · <sub>指標＋警示 · 台股／台指期／美股通用</sub>
+<a href="01.%20%E7%B8%BD%E9%AB%94%E7%92%B0%E5%A2%83%E8%A7%80%E6%B8%AC/%E7%BE%8E%E8%82%A1%E7%A5%9E%E5%A5%87%E6%BF%BE%E7%B6%B2/"><img src="01.%20%E7%B8%BD%E9%AB%94%E7%92%B0%E5%A2%83%E8%A7%80%E6%B8%AC/%E7%BE%8E%E8%82%A1%E7%A5%9E%E5%A5%87%E6%BF%BE%E7%B6%B2/assets/cover.png" width="720" alt="明碼開源第 2 彈：美股神奇濾網"></a><br>
+<b>第 2 彈：美股神奇濾網</b> · <sub>指標＋警示 · 美股 ETF 比值紅綠燈</sub>
 
 <br><br>
 
-[![看第 1 彈](https://img.shields.io/badge/📄_第_1_彈：開盤區間突破_ORB_PRO-3DDC84?style=for-the-badge)](03.%20%E6%8A%80%E8%A1%93%E9%9D%A2%E8%A7%80%E6%B8%AC/%E9%96%8B%E7%9B%A4%E5%8D%80%E9%96%93%E7%AA%81%E7%A0%B4%20ORB%20PRO/)
+[![看第 2 彈](https://img.shields.io/badge/📄_第_2_彈：美股神奇濾網-3DDC84?style=for-the-badge)](01.%20%E7%B8%BD%E9%AB%94%E7%92%B0%E5%A2%83%E8%A7%80%E6%B8%AC/%E7%BE%8E%E8%82%A1%E7%A5%9E%E5%A5%87%E6%BF%BE%E7%B6%B2/)
 &nbsp;
-[![開通免費美股即時報價](https://img.shields.io/badge/📈_開通免費美股即時報價-F59E0B?style=for-the-badge)](https://www.xq.com.tw/us-realtime/?utm_source=mofi&utm_medium=kol&utm_campaign=2026_usrt_retention&utm_content=261211_orb_script)
+[![開通免費美股即時報價](https://img.shields.io/badge/📈_開通免費美股即時報價-F59E0B?style=for-the-badge)](https://www.xq.com.tw/us-realtime/?utm_source=mofi&utm_medium=kol&utm_campaign=2026_usrt_retention&utm_content=261217_usfilter_script)
+
+<sub>已放出：[第 1 彈 開盤區間突破 ORB PRO](03.%20%E6%8A%80%E8%A1%93%E9%9D%A2%E8%A7%80%E6%B8%AC/%E9%96%8B%E7%9B%A4%E5%8D%80%E9%96%93%E7%AA%81%E7%A0%B4%20ORB%20PRO/) · [第 2 彈 美股神奇濾網](01.%20%E7%B8%BD%E9%AB%94%E7%92%B0%E5%A2%83%E8%A7%80%E6%B8%AC/%E7%BE%8E%E8%82%A1%E7%A5%9E%E5%A5%87%E6%BF%BE%E7%B6%B2/)</sub>
 
 </div>
 
@@ -89,6 +91,7 @@
 | 🖥️<br>看盤頁面 | **老墨的看盤介面**<br><sub>ZERO SYSTEM PRO MAX · 六頁籤一站式 · 9/25 加入 COMBO、新聞聲量</sub> | 匯入一個檔，整套看盤環境直接長出來 | [📄](00.%20%E7%9C%8B%E7%9B%A4%E9%A0%81%E9%9D%A2/ZERO%20SYSTEM%20PRO%20MAX/) |
 | 🌍<br>總體環境 | **產業輪動雷達 RRG**<br><sub>台股族群 × 細產業</sub> | 一眼看出資金正輪動到哪個產業 | [📄](01.%20%E7%B8%BD%E9%AB%94%E7%92%B0%E5%A2%83%E8%A7%80%E6%B8%AC/RRG%20%E7%94%A2%E6%A5%AD%E8%BC%AA%E5%8B%95%E9%81%B8%E8%82%A1%E7%AD%96%E7%95%A5/) |
 | 🌍<br>總體環境 | **風險偏好性指標**<br><sub>台股 × 美股</sub> | 市場資金在衝還是在縮 | [📄](01.%20%E7%B8%BD%E9%AB%94%E7%92%B0%E5%A2%83%E8%A7%80%E6%B8%AC/%E9%A2%A8%E9%9A%AA%E5%81%8F%E5%A5%BD%E6%80%A7/) |
+| 🌍<br>總體環境 | 🆕 🔓 **美股神奇濾網**<br><sub>指標＋警示 · 美股 · 明碼開源</sub> | 兩檔美股 ETF 相除，資金偏攻擊還是偏防守，用紅綠燈畫在圖上 | [📄](01.%20%E7%B8%BD%E9%AB%94%E7%92%B0%E5%A2%83%E8%A7%80%E6%B8%AC/%E7%BE%8E%E8%82%A1%E7%A5%9E%E5%A5%87%E6%BF%BE%E7%B6%B2/) |<!-- 🆕 added:2026-12-17 -->
 | 🌍<br>總體環境 | **大盤融資維持率** | 檢查全市場散戶熱度 | [📄](01.%20%E7%B8%BD%E9%AB%94%E7%92%B0%E5%A2%83%E8%A7%80%E6%B8%AC/%E5%A4%A7%E7%9B%A4%E8%9E%8D%E8%B3%87%E7%B6%AD%E6%8C%81%E7%8E%87/) |
 | 🏢<br>基本面 | **本益比通道**<br><sub>PE 標準差通道</sub> | 現在是貴還是便宜 | [📄](02.%20%E5%9F%BA%E6%9C%AC%E9%9D%A2%E8%A7%80%E6%B8%AC/%E6%9C%AC%E7%9B%8A%E6%AF%94%E9%80%9A%E9%81%93/) |
 | 📈<br>技術面 | **SUPER TREND PRO MAX** | 檢查趨勢反轉神器 | [📄](03.%20%E6%8A%80%E8%A1%93%E9%9D%A2%E8%A7%80%E6%B8%AC/SUPER%20TREND%20PRO%20MAX%20%E8%B6%85%E7%B4%9A%E8%B6%A8%E5%8B%A2%E7%89%B9%E5%8C%96%E7%89%88/) |
